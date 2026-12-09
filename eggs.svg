@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 440">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#e9eac8"/><stop offset="1" stop-color="#c4d197"/></linearGradient><radialGradient id="e" cx=".36" cy=".24" r=".8"><stop stop-color="#f9d8b5"/><stop offset=".7" stop-color="#bc7845"/><stop offset="1" stop-color="#8a4b2d"/></radialGradient><radialGradient id="w" cx=".35" cy=".24" r=".8"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#c8c5a6"/></radialGradient><filter id="s"><feGaussianBlur stdDeviation="12"/></filter></defs>
+<rect width="620" height="440" rx="36" fill="url(#bg)"/>
+<path d="M580 0q-130 65-122 140M620 51q-102 20-150 73" stroke="#829c5d" stroke-width="9" fill="none"/><path d="M458 118q-40-95 58-96-8 75-58 96M511 69q-5-61 71-65-9 58-71 65M489 104q55-58 112 5-62 20-112-5" fill="#789857" opacity=".75"/>
+<ellipse cx="312" cy="348" rx="228" ry="44" fill="#5f6b36" opacity=".25" filter="url(#s)"/>
+<path d="M80 236 505 208 560 293 514 365 135 373 64 304z" fill="#9b8a65"/>
+<path d="M80 236 505 208 560 293 133 321 64 304z" fill="#c2b08a"/>
+<g stroke="#a18c66" stroke-width="7" fill="#817151"><ellipse cx="150" cy="267" rx="54" ry="30"/><ellipse cx="282" cy="257" rx="54" ry="30"/><ellipse cx="415" cy="247" rx="54" ry="30"/><ellipse cx="203" cy="311" rx="54" ry="30"/><ellipse cx="335" cy="301" rx="54" ry="30"/><ellipse cx="467" cy="291" rx="54" ry="30"/></g>
+<g fill="url(#e)"><path d="M150 122c-39 0-66 79-61 112 8 66 116 65 122 0 4-35-24-112-61-112z"/><path d="M282 110c-39 0-66 79-61 112 8 66 116 65 122 0 4-35-24-112-61-112z"/><path d="M467 158c-39 0-66 79-61 112 8 66 116 65 122 0 4-35-24-112-61-112z"/></g><g fill="url(#w)"><path d="M415 106c-39 0-66 79-61 112 8 66 116 65 122 0 4-35-24-112-61-112z"/><path d="M203 174c-39 0-66 79-61 112 8 66 116 65 122 0 4-35-24-112-61-112z"/><path d="M335 164c-39 0-66 79-61 112 8 66 116 65 122 0 4-35-24-112-61-112z"/></g>
+<path d="M64 304 133 321 560 293 514 365 135 373z" fill="#b5a17b"/><path d="M135 335 514 312" stroke="#e1d2ab" stroke-width="4" stroke-dasharray="18 12"/>
+</svg>
