@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "khaatigo",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-09",
+  "workers_dev": true,
+  "d1_databases": [{
+    "binding": "DB",
+    "database_name": "khaatigo-db",
+    "database_id": "090ca9fa-f664-4070-a0b8-a966c5ff8fae"
+  }]
+}
