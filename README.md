@@ -1,11 +1,11 @@
 # Premium Shoshya | প্রিমিয়াম শস্য
 Bangla storefront and protected order management system (formerly KhaatiGo).
 
-**Live Cloudflare Pages address (existing):** [khaatigo.pages.dev](https://khaatigo.pages.dev/)
+**Live Cloudflare Pages address:** [premiumshoshya.pages.dev](https://premiumshoshya.pages.dev/)
 
-**Admin dashboard:** [khaatigo.pages.dev/admin](https://khaatigo.pages.dev/admin)
+**Admin dashboard:** [premiumshoshya.pages.dev/admin](https://premiumshoshya.pages.dev/admin)
 
-**ChatGPT Site deployment:** [Premium Shoshya](https://khaatigo.flowygate.chatgpt.site/). These environments may have separate runtime databases; do not assume their orders are synchronized.
+**ChatGPT Site deployment:** [Premium Shoshya](https://premiumshoshya.flowygate.chatgpt.site/). These environments may have separate runtime databases; do not assume their orders are synchronized.
 
 ## Hosting and automatic deployment
 - main contains the application and deploys the Cloudflare Worker (khaatigo).
@@ -23,3 +23,8 @@ Bangla storefront and protected order management system (formerly KhaatiGo).
 - /api/price is public; /api/orders accepts validated guest orders.
 - /admin requires the admin key to retrieve orders or update prices/status.
 - Email notifications require an independently configured provider; not enabled by this source.
+
+## Inventory
+- GET /api/products exposes live catalog stock and price; admin can add or edit product price, stock, status.
+- Orders atomically reserve known stock; cancellation restores reserved quantities. Unknown initial stock is not invented.
+- Existing orders and egg prices are preserved; inventory schema initializes additively on first API call.
