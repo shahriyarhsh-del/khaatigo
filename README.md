@@ -28,3 +28,4 @@ Bangla storefront and protected order management system (formerly KhaatiGo).
 - GET /api/products exposes live catalog stock and price; admin can add or edit product price, stock, status.
 - Orders atomically reserve known stock; cancellation restores reserved quantities. Unknown initial stock is not invented.
 - Existing orders and egg prices are preserved; inventory schema initializes additively on first API call.
+- Each product has configurable minimum order quantity (default 1); enforced by server.
